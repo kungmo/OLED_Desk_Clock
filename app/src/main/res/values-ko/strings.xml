@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="time_format">시간제</string>
+    <string name="show_date">날짜 표시</string>
+    <string name="show_weekday">요일 표시</string>
+    <string name="font">글꼴</string>
+    <string name="background">배경색</string>
+    <string name="orientation">화면 방향</string>
+    <string name="screen_rest">화면 휴식</string>
+    <string name="rest_help">켜면 매시 정각과 30분에 30초 동안 화면에 검정색을 표시합니다.</string>
+    <string name="burn_in">OLED 번인 완화</string>
+    <string name="view_details">동작 보기</string>
+    <string name="weather_location">날씨 위치</string>
+    <string name="weather_credits">날씨 Open-Meteo · 도시 GeoNames</string>
+    <string name="settings_title">시계 설정</string>
+    <string name="close">닫기</string>
+    <string name="use_device_brightness">기기 밝기 사용</string>
+    <string name="brightness_slider">앱에서 사용하는 화면 밝기</string>
+    <string name="brightness_device">화면 밝기  기기 설정</string>
+    <string name="current_location">현재 위치</string>
+    <string name="cancel">취소</string>
+    <string name="custom_background">배경색 직접 입력</string>
+    <string name="hex_example">#142024처럼 입력하세요.</string>
+    <string name="apply">적용</string>
+    <string name="hex_error"># 뒤에 16진수 여섯 자리를 입력하세요.</string>
+    <string name="city_hint">서울 또는 Seoul</string>
+    <string name="city_help">선택한 도시의 날씨가 오른쪽 위에 표시됩니다.</string>
+    <string name="city_search">날씨 도시 검색</string>
+    <string name="search">검색</string>
+    <string name="hide_weather">날씨 숨기기</string>
+    <string name="city_short">도시 이름을 두 글자 이상 입력하세요.</string>
+    <string name="searching">검색 중…</string>
+    <string name="search_failed">검색에 실패했습니다. 인터넷 연결을 확인한 뒤 다시 시도하세요.</string>
+    <string name="city_no_results">검색 결과가 없습니다. 도시의 영문 이름으로도 검색해 보세요.</string>
+    <string name="city_pick_help">검색 결과에서 도시를 고르세요.</string>
+    <string name="city_pick">도시 선택</string>
+    <string name="back">돌아가기</string>
+    <string name="hidden">표시 안 함</string>
+    <string name="open_settings">화면을 누르면 시계 설정이 열립니다.</string>
+    <string name="enable_location">위치 서비스를 켜 주세요</string>
+    <string name="location_message">현재 위치 날씨를 찾으려면 기기의 위치 서비스를 켜야 합니다.</string>
+    <string name="location_settings">위치 설정</string>
+    <string name="location_settings_error">설정에서 위치 서비스를 켜 주세요.</string>
+    <string name="later">나중에</string>
+    <string name="no_approx_location">대략적인 위치를 확인할 수 없습니다. 위치 서비스를 확인해 주세요.</string>
+    <string name="no_location">위치를 찾지 못했습니다. Wi-Fi 또는 위치 서비스를 확인해 주세요.</string>
+    <string name="location_required">현재 위치 날씨를 표시하려면 대략적인 위치 권한이 필요합니다.</string>
+    <string name="burn_in_help" formatted="false">• 위치 이동\n매분 시계와 상단 표시를 옮깁니다. 분 사이에도 약 12초마다 조금씩 움직입니다.\n\n• 숫자 전환\n분이 바뀌면 기존 숫자가 위로 움직이며 흐려지고 새 숫자가 나타납니다.\n\n• 배경과 밝기\n기본값은 순검정 배경과 앱 밝기 18%입니다. 배경색과 밝기를 설정에서 바꿀 수 있습니다. 시계 화면에서는 상태 표시줄과 탐색 표시줄을 자동으로 숨깁니다.\n\n• 화면 휴식\n이 옵션을 켜면 매시 정각과 30분에 30초 동안 순검정 화면을 표시합니다. 설정을 보는 동안에는 휴식을 미룹니다.\n\n장시간 화면을 켜 두면 OLED 번인 위험은 남습니다.</string>
+    <string name="app_name">OLED 탁상시계</string>
+    <string name="language">언어</string>
+    <string name="ui_language">ko</string>
+    <string name="brightness_value">화면 밝기  %1$d%%</string>
+    <string name="resting">화면 휴식 중</string>
+    <string name="open_settings_suffix">누르면 시계 설정이 열립니다.</string>
+    <string name="temperature_spoken">섭씨 %1$d도</string>
+    <string name="sky_clear">맑음</string>
+    <string name="sky_partly_cloudy">구름 조금</string>
+    <string name="sky_cloudy">흐림</string>
+    <string name="sky_fog">안개</string>
+    <string name="sky_rain">비</string>
+    <string name="sky_snow">눈</string>
+    <string name="sky_thunder">뇌우</string>
+    <string name="sky_unknown">날씨 정보</string>
+    <string-array name="time_formats">
+        <item>24시간제</item>
+        <item>12시간제</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>굵고 좁은 글꼴</item>
+        <item>산세리프</item>
+        <item>고정폭</item>
+        <item>세리프</item>
+    </string-array>
+    <string-array name="orientations">
+        <item>기기 설정 따르기</item>
+        <item>0° (세로)</item>
+        <item>90° (가로)</item>
+        <item>180° (세로 거꾸로)</item>
+        <item>270° (가로 거꾸로)</item>
+    </string-array>
+    <string-array name="colors">
+        <item>순검정 (기본)</item>
+        <item>짙은 남색</item>
+        <item>짙은 청록</item>
+        <item>짙은 갈색</item>
+        <item>짙은 회색</item>
+        <item>직접 입력</item>
+    </string-array>
+    <string-array name="weather_sources">
+        <item>현재 위치 사용</item>
+        <item>도시 직접 선택</item>
+        <item>날씨 숨기기</item>
+    </string-array>
+    <string-array name="languages">
+        <item>시스템 언어 따르기</item>
+        <item>한국어</item>
+        <item>English</item>
+    </string-array>
+</resources>

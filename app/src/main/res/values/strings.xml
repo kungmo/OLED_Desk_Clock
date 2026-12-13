@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="time_format">Time format</string>
+    <string name="show_date">Show date</string>
+    <string name="show_weekday">Show day of the week</string>
+    <string name="font">Clock font</string>
+    <string name="background">Background color</string>
+    <string name="orientation">Screen orientation</string>
+    <string name="screen_rest">Screen rest</string>
+    <string name="rest_help">Shows a black screen for 30 seconds at the top and halfway point of each hour.</string>
+    <string name="burn_in">OLED burn-in mitigation</string>
+    <string name="view_details">View details</string>
+    <string name="weather_location">Weather location</string>
+    <string name="weather_credits">Weather by Open-Meteo · City data by GeoNames</string>
+    <string name="settings_title">Clock settings</string>
+    <string name="close">Close</string>
+    <string name="use_device_brightness">Use device brightness</string>
+    <string name="brightness_slider">Clock screen brightness</string>
+    <string name="brightness_device">Brightness · Device setting</string>
+    <string name="current_location">Current location</string>
+    <string name="cancel">Cancel</string>
+    <string name="custom_background">Custom background color</string>
+    <string name="hex_example">Enter a color such as #142024.</string>
+    <string name="apply">Apply</string>
+    <string name="hex_error">Enter six hexadecimal digits, with an optional #.</string>
+    <string name="city_hint">Seoul or London</string>
+    <string name="city_help">Weather for the selected city appears in the top right.</string>
+    <string name="city_search">Search for a weather city</string>
+    <string name="search">Search</string>
+    <string name="hide_weather">Hide weather</string>
+    <string name="city_short">Enter at least two characters.</string>
+    <string name="searching">Searching…</string>
+    <string name="search_failed">Search failed. Check your internet connection and try again.</string>
+    <string name="city_no_results">No cities found. Try an alternate spelling.</string>
+    <string name="city_pick_help">Choose a city from the results.</string>
+    <string name="city_pick">Choose a city</string>
+    <string name="back">Back</string>
+    <string name="hidden">Hidden</string>
+    <string name="open_settings">Tap the screen to open clock settings.</string>
+    <string name="enable_location">Turn on location services</string>
+    <string name="location_message">Turn on device location to show local weather.</string>
+    <string name="location_settings">Location settings</string>
+    <string name="location_settings_error">Turn on location services in Settings.</string>
+    <string name="later">Later</string>
+    <string name="no_approx_location">Approximate location is unavailable. Check your location settings.</string>
+    <string name="no_location">Could not find your location. Check Wi-Fi or location settings.</string>
+    <string name="location_required">Local weather needs approximate location permission.</string>
+    <string name="burn_in_help" formatted="false">• Position shifting\nThe clock and its top labels shift every minute, with a smaller shift about every 12 seconds.\n\n• Digit transition\nWhen the minute changes, the previous digits move up and fade as the new digits appear.\n\n• Background and brightness\nThe defaults are a pure black background and 18% app brightness. Both can be adjusted. The clock automatically hides the status and navigation bars.\n\n• Screen rest\nWhen enabled, the screen goes black for 30 seconds at the top and halfway point of each hour. Screen rest is postponed while settings are open.\n\nOLED burn-in can still occur when the screen stays on for long periods.</string>
+    <string name="app_name">OLED Desk Clock</string>
+    <string name="language">Language</string>
+    <string name="ui_language">en</string>
+    <string name="brightness_value">Brightness  %1$d%%</string>
+    <string name="resting">Screen rest in progress</string>
+    <string name="open_settings_suffix">Tap to open clock settings.</string>
+    <string name="temperature_spoken">%1$d degrees Celsius</string>
+    <string name="sky_clear">Clear</string>
+    <string name="sky_partly_cloudy">Partly cloudy</string>
+    <string name="sky_cloudy">Cloudy</string>
+    <string name="sky_fog">Fog</string>
+    <string name="sky_rain">Rain</string>
+    <string name="sky_snow">Snow</string>
+    <string name="sky_thunder">Thunderstorms</string>
+    <string name="sky_unknown">Weather</string>
+    <string-array name="time_formats">
+        <item>24-hour</item>
+        <item>12-hour</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>Bold condensed</item>
+        <item>Sans serif</item>
+        <item>Monospace</item>
+        <item>Serif</item>
+    </string-array>
+    <string-array name="orientations">
+        <item>Follow device settings</item>
+        <item>0° (Portrait)</item>
+        <item>90° (Landscape)</item>
+        <item>180° (Reverse portrait)</item>
+        <item>270° (Reverse landscape)</item>
+    </string-array>
+    <string-array name="colors">
+        <item>Pure black (default)</item>
+        <item>Deep navy</item>
+        <item>Deep teal</item>
+        <item>Deep brown</item>
+        <item>Dark gray</item>
+        <item>Custom color</item>
+    </string-array>
+    <string-array name="weather_sources">
+        <item>Use current location</item>
+        <item>Choose a city</item>
+        <item>Hide weather</item>
+    </string-array>
+    <string-array name="languages">
+        <item>Follow system language</item>
+        <item>한국어</item>
+        <item>English</item>
+    </string-array>
+</resources>
